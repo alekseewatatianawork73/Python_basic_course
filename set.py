@@ -6,7 +6,7 @@
 # множества, заданные перечислением элементов
 colors = {'red', 'green', 'blue', 'yellow', 'black'}
 nums = {10, 20, 70, 40, 50}
-fruits = set({'apple', 'banana', 'peach'})
+fruits = set(('apple', 'banana', 'peach'))
 
 
 # ==========================================
